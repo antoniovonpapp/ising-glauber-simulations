@@ -7,6 +7,9 @@ This repository contains the Python code, simulations results and figures for Ch
 The simulations study single-site heat-bath Glauber dynamics on a square lattice with free boundary conditions and no external magnetic field.
 They compare numerical estimates and bounds of mixing times with the theoretical bounds derived in the thesis.
 
+At high temperatures, estimated coupling times were consistent with \(N\log N\) growth in the number of spins \(N\). 
+At low temperatures, the magnetization based lower bound grew rapidly with lattice side length \(n\), consistent with exponential growth.
+
 ## Numerical experiments
 The experiments use an $n \times n$ lattice with $N=n^2$ spins. One sweep consists of $N$ single-site updates.
 
